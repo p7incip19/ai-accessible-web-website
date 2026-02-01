@@ -1,0 +1,553 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    color: #212121;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+header {
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo h1 {
+    color: #1976d2;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #424242;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    color: #1976d2;
+    background-color: #f5f9ff;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #1976d2 0%, #2196f3 100%);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.hero .subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.number {
+    display: block;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.label {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* General Section Styles */
+.section {
+    padding: 100px 0;
+}
+
+.alt-bg {
+    background-color: #f8f9fa;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    color: #1a237e;
+}
+
+/* Overview Section */
+.overview-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.overview-text p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #424242;
+}
+
+.overview-diagram {
+    text-align: center;
+}
+
+.diagram {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+/* Problem Section */
+.problem-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.problem-diagram {
+    text-align: center;
+}
+
+.flow-diagram {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.problem-details h3 {
+    margin-bottom: 20px;
+    color: #d32f2f;
+    font-size: 1.5rem;
+}
+
+.barriers-list {
+    list-style-position: inside;
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #424242;
+}
+
+.barriers-list li {
+    margin-bottom: 10px;
+}
+
+/* Solution Section */
+.solution-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.solution-diagram {
+    text-align: center;
+}
+
+.architecture-diagram {
+    width: 100%;
+    max-width: 700px;
+    height: 450px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.solution-details h3 {
+    margin-bottom: 20px;
+    color: #388e3c;
+    font-size: 1.5rem;
+}
+
+.solution-steps {
+    list-style-position: inside;
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #424242;
+}
+
+.solution-steps li {
+    margin-bottom: 15px;
+}
+
+/* Market Section */
+.market-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.market-diagrams {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.market-diagram {
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.pie-chart {
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+}
+
+.growth-chart {
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+}
+
+.market-details h3 {
+    margin-bottom: 20px;
+    color: #7b1fa2;
+    font-size: 1.5rem;
+}
+
+.market-insights {
+    list-style-position: inside;
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #424242;
+}
+
+.market-insights li {
+    margin-bottom: 15px;
+}
+
+/* Tech Section */
+.tech-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.tech-diagram {
+    text-align: center;
+}
+
+.system-architecture {
+    width: 100%;
+    max-width: 800px;
+    height: 550px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.tech-details h3 {
+    margin-bottom: 20px;
+    color: #00695c;
+    font-size: 1.5rem;
+}
+
+.tech-components {
+    list-style-position: inside;
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #424242;
+    margin-bottom: 30px;
+}
+
+.tech-components li {
+    margin-bottom: 10px;
+}
+
+.tech-strategies {
+    list-style-position: inside;
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #424242;
+}
+
+.tech-strategies li {
+    margin-bottom: 10px;
+}
+
+/* Business Section */
+.business-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.business-models {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.business-model {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+
+.business-model h3 {
+    margin-bottom: 15px;
+    color: #f57c00;
+    font-size: 1.3rem;
+}
+
+.business-model ul {
+    list-style-position: inside;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #424242;
+}
+
+.revenue-projection {
+    text-align: center;
+}
+
+.revenue-chart {
+    width: 100%;
+    max-width: 500px;
+    height: 250px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+/* Roadmap Section */
+.timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #1976d2;
+    left: 30px;
+    margin-left: -2px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px;
+    padding-left: 80px;
+}
+
+.timeline-date {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: #1976d2;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.timeline-content {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 25px;
+}
+
+.timeline-content h3 {
+    margin-bottom: 15px;
+    color: #1a237e;
+}
+
+.timeline-content ul {
+    list-style-position: inside;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #424242;
+}
+
+/* Footer */
+footer {
+    background: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .overview-content,
+    .problem-content,
+    .solution-content,
+    .market-content,
+    .tech-content,
+    .business-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .problem-diagram,
+    .solution-diagram,
+    .tech-diagram {
+        justify-self: center;
+    }
+    
+    .market-diagrams {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+    
+    .section h2 {
+        font-size: 2rem;
+    }
+    
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .timeline::before {
+        left: 15px;
+    }
+    
+    .timeline-item {
+        padding-left: 50px;
+    }
+    
+    .timeline-date {
+        left: 0;
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+}
+
+/* Animation Classes */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.delay-1 {
+    animation-delay: 0.1s;
+}
+
+.delay-2 {
+    animation-delay: 0.2s;
+}
+
+.delay-3 {
+    animation-delay: 0.3s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

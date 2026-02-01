@@ -451,6 +451,247 @@ nav {
     padding: 20px;
 }
 
+/* Enhanced Analysis Page Styles */
+.analysis-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.analysis-text h3 {
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.deep-analysis-list {
+    list-style-position: outside;
+    padding-left: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #424242;
+}
+
+.deep-analysis-list li {
+    margin-bottom: 15px;
+}
+
+.analysis-diagram {
+    text-align: center;
+}
+
+.ecosystem-diagram {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.stakeholders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.stakeholder-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 25px;
+}
+
+.stakeholder-card h3 {
+    color: #1a237e;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.stakeholder-card p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.stakeholder-card p strong {
+    color: #1a237e;
+}
+
+.stakeholder-alignment {
+    margin-top: 40px;
+}
+
+.alignment-diagram {
+    width: 100%;
+    max-width: 800px;
+    height: 350px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.strategy-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.strategy-phases h3 {
+    color: #1a237e;
+    margin-bottom: 25px;
+}
+
+.phase-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.phase {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.phase-number {
+    min-width: 40px;
+    height: 40px;
+    background: #1976d2;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.phase-info h4 {
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.phase-info ul {
+    padding-left: 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #424242;
+}
+
+.phase-info li {
+    margin-bottom: 5px;
+}
+
+.strategy-principles h3 {
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.principles-list {
+    list-style-position: outside;
+    padding-left: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #424242;
+}
+
+.principles-list li {
+    margin-bottom: 15px;
+}
+
+.risks-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.risk-category h3 {
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.risks-list {
+    list-style-position: outside;
+    padding-left: 20px;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #424242;
+}
+
+.risks-list li {
+    margin-bottom: 20px;
+}
+
+.mitigation {
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.risk-visualization h3 {
+    color: #1a237e;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.risk-matrix {
+    width: 100%;
+    max-width: 500px;
+    height: 450px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.framework-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.reference-architecture h3 {
+    color: #1a237e;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.architecture-diagram {
+    width: 100%;
+    max-width: 800px;
+    height: 550px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.success-factors h3 {
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.success-list {
+    list-style-position: outside;
+    padding-left: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #424242;
+}
+
+.success-list li {
+    margin-bottom: 15px;
+}
+
 /* Footer */
 footer {
     background: #1a237e;
@@ -460,6 +701,21 @@ footer {
 }
 
 /* Responsive Design */
+@media (max-width: 1200px) {
+    .analysis-content,
+    .strategy-content,
+    .risks-content,
+    .framework-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .analysis-diagram,
+    .alignment-diagram,
+    .architecture-diagram {
+        justify-self: center;
+    }
+}
+
 @media (max-width: 1024px) {
     .overview-content,
     .problem-content,
@@ -509,17 +765,12 @@ footer {
         gap: 15px;
     }
     
-    .timeline::before {
-        left: 15px;
+    .risks-content {
+        grid-template-columns: 1fr;
     }
     
-    .timeline-item {
-        padding-left: 50px;
-    }
-    
-    .timeline-date {
-        left: 0;
-        margin-left: 0;
+    .priorities-grid {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -538,6 +789,14 @@ footer {
     
     .container {
         padding: 0 15px;
+    }
+    
+    .stakeholders-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .phase {
+        flex-direction: column;
     }
 }
 

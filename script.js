@@ -143,11 +143,29 @@ document.addEventListener('DOMContentLoaded', function() {
         statObserver.observe(stat);
     });
 
-    // Add click handlers for the roadmap timeline
-    const timelineItems = document.querySelectorAll('.timeline-item');
-    timelineItems.forEach(item => {
-        item.addEventListener('click', function() {
+    // Add click handlers for the roadmap phase details
+    const priorityPhases = document.querySelectorAll('.priority-phase');
+    priorityPhases.forEach(phase => {
+        phase.addEventListener('click', function() {
             this.classList.toggle('expanded');
         });
     });
+
+    // Add interactive tooltips to roadmap diagram
+    const roadmapDiagram = document.querySelector('.roadmap-diagram');
+    if (roadmapDiagram) {
+        // Add event listeners to roadmap elements
+        const roadmapElements = roadmapDiagram.querySelectorAll('rect, circle');
+        roadmapElements.forEach(element => {
+            element.style.cursor = 'pointer';
+            
+            element.addEventListener('mouseenter', function() {
+                this.style.opacity = '0.8';
+            });
+            
+            element.addEventListener('mouseleave', function() {
+                this.style.opacity = '1';
+            });
+        });
+    }
 });

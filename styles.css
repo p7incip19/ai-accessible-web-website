@@ -382,58 +382,73 @@ nav {
 }
 
 /* Roadmap Section */
-.timeline {
-    max-width: 800px;
-    margin: 0 auto;
-    position: relative;
-}
-
-.timeline::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 4px;
-    background: #1976d2;
-    left: 30px;
-    margin-left: -2px;
-}
-
-.timeline-item {
-    position: relative;
+.roadmap-intro {
+    text-align: center;
     margin-bottom: 50px;
-    padding-left: 80px;
+    font-size: 1.2rem;
+    color: #424242;
 }
 
-.timeline-date {
-    position: absolute;
-    left: 0;
-    top: 0;
-    background: #1976d2;
-    color: white;
-    padding: 5px 15px;
-    border-radius: 20px;
-    font-size: 0.9rem;
-    font-weight: 600;
+.roadmap-visualization {
+    text-align: center;
+    margin-bottom: 50px;
 }
 
-.timeline-content {
+.roadmap-diagram {
+    width: 100%;
+    max-width: 800px;
+    height: 650px;
     background: white;
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.roadmap-details {
+    margin-top: 60px;
+}
+
+.priorities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.priority-phase {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     padding: 25px;
 }
 
-.timeline-content h3 {
-    margin-bottom: 15px;
+.priority-phase h4 {
     color: #1a237e;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
 }
 
-.timeline-content ul {
+.priority-phase ul {
     list-style-position: inside;
-    font-size: 1rem;
+    font-size: 0.95rem;
     line-height: 1.8;
     color: #424242;
+}
+
+.priority-phase li {
+    margin-bottom: 8px;
+}
+
+/* Motivation Diagram */
+.motivation-diagram {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
 }
 
 /* Footer */

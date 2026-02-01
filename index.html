@@ -53,23 +53,65 @@
                 <h2>Project Overview</h2>
                 <div class="overview-content">
                     <div class="overview-text">
-                        <p>The current web ecosystem is designed primarily for human interaction, creating significant barriers for AI agents trying to assist users. Our research proposes a standardized approach for web applications to provide AI-accessible modes.</p>
-                        <p>Just as websites offer dark/light modes for human preference, they should offer AI-accessible modes for intelligent agents.</p>
+                        <h3>Motivation & Background</h3>
+                        <p>The rapid advancement of AI agents has created a fundamental mismatch with web application design. Current web interfaces are optimized for human interaction patterns, creating significant friction for AI agents that could provide valuable assistance to users.</p>
+                        <p><strong>The Core Problem:</strong> As AI agents become more sophisticated, they're increasingly blocked by human-centric web interfaces, forcing users to switch between AI tools and web services.</p>
+                        <p><strong>The Opportunity:</strong> Creating standardized AI-accessible modes could unlock massive value by enabling seamless human-AI collaboration in web environments.</p>
                     </div>
                     <div class="overview-diagram">
-                        <svg viewBox="0 0 400 200" class="diagram">
-                            <!-- Human vs AI Access Comparison -->
-                            <rect x="50" y="30" width="130" height="140" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" rx="8"/>
-                            <text x="115" y="60" text-anchor="middle" font-weight="600">Human Mode</text>
-                            <circle cx="90" cy="100" r="20" fill="#1976d2"/>
-                            <line x1="110" y1="90" x2="140" y2="90" stroke="#1976d2" stroke-width="3"/>
-                            <line x1="110" y1="110" x2="140" y2="110" stroke="#1976d2" stroke-width="3"/>
+                        <svg viewBox="0 0 500 300" class="motivation-diagram">
+                            <!-- Current Situation -->
+                            <g transform="translate(0, 0)">
+                                <rect x="0" y="0" width="230" height="280" fill="#ffebee" stroke="#d32f2f" stroke-width="2" rx="8"/>
+                                <text x="115" y="30" text-anchor="middle" font-weight="600" font-size="14">Current Web</text>
+                                <text x="115" y="50" text-anchor="middle" font-size="12" fill="#d32f2f">Human-First</text>
+                                
+                                <!-- Human User -->
+                                <circle cx="60" cy="100" r="25" fill="#1976d2"/>
+                                <text x="60" y="135" text-anchor="middle" font-size="12">Human</text>
+                                
+                                <!-- Human Interaction -->
+                                <rect x="90" y="90" width="120" height="30" fill="#e3f2fd" stroke="#1976d2" stroke-width="1" rx="4"/>
+                                <text x="150" y="110" text-anchor="middle" font-size="10">Click, Type,</text>
+                                <text x="150" y="122" text-anchor="middle" font-size="10">Scroll, Navigate</text>
+                                
+                                <!-- AI Agent Blocked -->
+                                <circle cx="60" cy="200" r="25" fill="#d32f2f"/>
+                                <text x="60" y="235" text-anchor="middle" font-size="12" fill="#d32f2f">AI Agent</text>
+                                
+                                <!-- Block Icon -->
+                                <rect x="90" y="190" width="120" height="30" fill="#ffcdd2" stroke="#b71c1c" stroke-width="1" rx="4"/>
+                                <text x="150" y="210" text-anchor="middle" font-size="10" fill="#b71c1c">Login Wall</text>
+                                <text x="150" y="222" text-anchor="middle" font-size="10" fill="#b71c1c">or CAPTCHA</text>
+                            </g>
                             
-                            <rect x="220" y="30" width="130" height="140" fill="#f1f8e9" stroke="#689f38" stroke-width="2" rx="8"/>
-                            <text x="285" y="60" text-anchor="middle" font-weight="600">AI Mode</text>
-                            <circle cx="260" cy="100" r="20" fill="#689f38"/>
-                            <polygon points="275,90 300,100 275,110" fill="#689f38"/>
-                            <line x1="280" y1="100" x2="300" y2="100" stroke="#689f38" stroke-width="3"/>
+                            <!-- Arrow -->
+                            <text x="250" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#212121">→</text>
+                            
+                            <!-- Proposed Solution -->
+                            <g transform="translate(270, 0)">
+                                <rect x="0" y="0" width="230" height="280" fill="#e8f5e8" stroke="#388e3c" stroke-width="2" rx="8"/>
+                                <text x="115" y="30" text-anchor="middle" font-weight="600" font-size="14">Future Web</text>
+                                <text x="115" y="50" text-anchor="middle" font-size="12" fill="#388e3c">AI-Accessible</text>
+                                
+                                <!-- Human User -->
+                                <circle cx="60" cy="90" r="25" fill="#1976d2"/>
+                                <text x="60" y="125" text-anchor="middle" font-size="12">Human</text>
+                                
+                                <!-- Human Interaction -->
+                                <rect x="90" y="80" width="120" height="30" fill="#e3f2fd" stroke="#1976d2" stroke-width="1" rx="4"/>
+                                <text x="150" y="100" text-anchor="middle" font-size="10">Click, Type,</text>
+                                <text x="150" y="112" text-anchor="middle" font-size="10">Scroll, Navigate</text>
+                                
+                                <!-- AI Agent -->
+                                <circle cx="60" cy="190" r="25" fill="#689f38"/>
+                                <text x="60" y="225" text-anchor="middle" font-size="12" fill="#388e3c">AI Agent</text>
+                                
+                                <!-- AI Access -->
+                                <rect x="90" y="180" width="120" height="30" fill="#c8e6c9" stroke="#388e3c" stroke-width="1" rx="4"/>
+                                <text x="150" y="200" text-anchor="middle" font-size="10" fill="#388e3c">AI API &</text>
+                                <text x="150" y="212" text-anchor="middle" font-size="10" fill="#388e3c">Structured Data</text>
+                            </g>
                         </svg>
                     </div>
                 </div>
@@ -463,56 +505,137 @@
 
         <section id="roadmap" class="section">
             <div class="container">
-                <h2>Development Roadmap</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-date">Q1 2024</div>
-                        <div class="timeline-content">
-                            <h3>Foundation</h3>
+                <h2>Detailed Development Roadmap</h2>
+                <div class="roadmap-intro">
+                    <p>Our strategic approach to bringing AI-accessible web interfaces to market, with clear milestones and success metrics.</p>
+                </div>
+                
+                <div class="roadmap-visualization">
+                    <svg viewBox="0 0 800  600" class="roadmap-diagram">
+                        <!-- Timeline axis -->
+                        <line x1="50" y1="50" x2="750" y2="50" stroke="#1976d2" stroke-width="3"/>
+                        
+                        <!-- Phase 1: Foundation -->
+                        <g transform="translate(50, 100)">
+                            <circle cx="0" cy="0" r="15" fill="#1976d2"/>
+                            <rect x="-60" y="10" width="120" height="80" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" rx="8"/>
+                            <text x="0" y="25" text-anchor="middle" font-weight="600" font-size="14">Q1 2024</text>
+                            <text x="0" y="45" text-anchor="middle" font-size="12">Foundation</text>
+                            <text x="0" y="65" text-anchor="middle" font-size="10">Research &amp; Prototype</text>
+                        </g>
+                        
+                        <!-- Phase 2: MVP -->
+                        <g transform="translate(250, 100)">
+                            <circle cx="0" cy="0" r="15" fill="#1976d2"/>
+                            <rect x="-60" y="10" width="120" height="80" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" rx="8"/>
+                            <text x="0" y="25" text-anchor="middle" font-weight="600" font-size="14">Q2 2024</text>
+                            <text x="0" y="45" text-anchor="middle" font-size="12">MVP Launch</text>
+                            <text x="0" y="65" text-anchor="middle" font-size="10">Beta &amp; Early Customers</text>
+                        </g>
+                        
+                        <!-- Phase 3: Scale -->
+                        <g transform="translate(450, 100)">
+                            <circle cx="0" cy="0" r="15" fill="#1976d2"/>
+                            <rect x="-60" y="10" width="120" height="80" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" rx="8"/>
+                            <text x="0" y="25" text-anchor="middle" font-weight="600" font-size="14">Q3-Q4 2024</text>
+                            <text x="0" y="45" text-anchor="middle" font-size="12">Scale &amp; Growth</text>
+                            <text x="0" y="65" text-anchor="middle" font-size="10">Expansion &amp; Enterprise</text>
+                        </g>
+                        
+                        <!-- Phase 4: Leadership -->
+                        <g transform="translate(650, 100)">
+                            <circle cx="0" cy="0" r="15" fill="#1976d2"/>
+                            <rect x="-60" y="10" width="120" height="80" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" rx="8"/>
+                            <text x="0" y="25" text-anchor="middle" font-weight="600" font-size="14">2025-2026</text>
+                            <text x="0" y="45" text-anchor="middle" font-size="12">Market Leadership</text>
+                            <text x="0" y="65" text-anchor="middle" font-size="10">Standard &amp; Partnerships</text>
+                        </g>
+                        
+                        <!-- Milestone indicators -->
+                        <g transform="translate(50, 200)">
+                            <rect width="700" height="350" fill="#f5f9ff" stroke="#1976d2" stroke-width="1" rx="8"/>
+                            <text x="350" y="25" text-anchor="middle" font-weight="600" font-size="16" fill="#1976d2">Key Milestones & Success Metrics</text>
+                            
+                            <!-- Milestone details -->
+                            <g transform="translate(20, 50)">
+                                <text x="0" y="0" font-weight="600" font-size="12">Phase 1: Foundation</text>
+                                <text x="0" y="20" font-size="11">• Complete market research</text>
+                                <text x="0" y="40" font-size="11">• Validate with 20+ potential customers</text>
+                                <text x="0" y="60" font-size="11">• Build working prototype</text>
+                                <text x="0" y="80" font-size="11">• Pilot with 5 web applications</text>
+                                <text x="0" y="100" font-size="11">• <strong>Success Metric:</strong> 80% positive validation</text>
+                            </g>
+                            
+                            <g transform="translate(20, 150)">
+                                <text x="0" y="0" font-weight="600" font-size="12">Phase 2: MVP Launch</text>
+                                <text x="0" y="20" font-size="11">• Launch beta program</text>
+                                <text x="0" y="40" font-size="11">• Onboard first 20 paying customers</text>
+                                <text x="0" y="60" font-size="11">• Complete developer documentation</text>
+                                <text x="0" y="80" font-size="11">• Reach $10K MRR</text>
+                                <text x="0" y="100" font-size="11">• <strong>Success Metric:</strong> 90% customer satisfaction</text>
+                            </g>
+                            
+                            <g transform="translate(350, 50)">
+                                <text x="0" y="0" font-weight="600" font-size="12">Phase 3: Scale & Growth</text>
+                                <text x="0" y="20" font-size="11">• Expand to 500+ web applications</text>
+                                <text x="0" y="40" font-size="11">• Launch enterprise features</text>
+                                <text x="0" y="60" font-size="11">• Begin international expansion</text>
+                                <text x="0" y="80" font-size="11">• Reach $100K MRR</text>
+                                <text x="0" y="100" font-size="11">• <strong>Success Metric:</strong> 75% retention rate</text>
+                            </g>
+                            
+                            <g transform="translate(350, 150)">
+                                <text x="0" y="0" font-weight="600" font-size="12">Phase 4: Market Leadership</text>
+                                <text x="0" y="20" font-size="11">• Establish as industry standard</text>
+                                <text x="0" y="40" font-size="11">• Secure 3+ major partnership agreements</text>
+                                <text x="0" y="60" font-size="11">• Reach $200K MRR</text>
+                                <text x="0" y="80" font-size="11">• Consider acquisition/licensing opportunities</text>
+                                <text x="0" y="100" font-size="11">• <strong>Success Metric:</strong> Market leadership position</text>
+                            </g>
+                        </g>
+                    </svg>
+                </div>
+                
+                <div class="roadmap-details">
+                    <h3>Strategic Priorities by Phase</h3>
+                    <div class="priorities-grid">
+                        <div class="priority-phase">
+                            <h4>Phase 1: Foundation (Q1 2024)</h4>
                             <ul>
-                                <li>Complete market research</li>
-                                <li>Validate problem with customers</li>
-                                <li>Build initial prototype</li>
-                                <li>Pilot with 5 web apps</li>
+                                <li>Validate market problem with potential customers</li>
+                                <li>Build minimum viable prototype</li>
+                                <li>Establish technical feasibility</li>
+                                <li>Secure initial funding/resources</li>
                             </ul>
                         </div>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-date">Q2 2024</div>
-                        <div class="timeline-content">
-                            <h3>MVP Launch</h3>
+                        
+                        <div class="priority-phase">
+                            <h4>Phase 2: MVP Launch (Q2 2024)</h4>
                             <ul>
-                                <li>Launch beta program</li>
-                                <li>Onboard first 20 customers</li>
-                                <li>Build developer documentation</li>
-                                <li>Reach $10K MRR</li>
+                                <li>Launch beta to early adopters</li>
+                                <li>Build developer tools and documentation</li>
+                                <li>Acquire first paying customers</li>
+                                <li>Refine product based on feedback</li>
                             </ul>
                         </div>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-date">Q3-Q4 2024</div>
-                        <div class="timeline-content">
-                            <h3>Scale & Growth</h3>
+                        
+                        <div class="priority-phase">
+                            <h4>Phase 3: Scale (Q3-Q4 2024)</h4>
                             <ul>
-                                <li>Expand to 500+ web apps</li>
-                                <li>Launch enterprise features</li>
-                                <li>International expansion</li>
-                                <li>Reach $100K MRR</li>
+                                <li>Expand to broader market</li>
+                                <li>Add enterprise features</li>
+                                <li>Build partner ecosystem</li>
+                                <li>Scale infrastructure</li>
                             </ul>
                         </div>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-date">2025-2026</div>
-                        <div class="timeline-content">
-                            <h3>Market Leadership</h3>
+                        
+                        <div class="priority-phase">
+                            <h4>Phase 4: Leadership (2025-2026)</h4>
                             <ul>
-                                <li>Establish as industry standard</li>
-                                <li>Major partnership agreements</li>
-                                <li>Reach $200K MRR</li>
-                                <li>Consider acquisition/licensing</li>
+                                <li>Establish industry standard</li>
+                                <li>Secure strategic partnerships</li>
+                                <li>Explore acquisition/licensing</li>
+                                <li>Plan next-generation features</li>
                             </ul>
                         </div>
                     </div>
